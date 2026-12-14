@@ -83,7 +83,7 @@
     <label class="form-label">Gambar (poster)</label>
     @if ($film && $film->gambar)
         <div class="mb-2">
-            <img src="{{ asset('storage/' . $film->gambar) }}" width="120" class="rounded">
+            <img src="{{ asset('uploads/' . $film->gambar) }}" width="120" class="rounded">
             <div class="form-text">Kosongkan jika tidak ingin mengganti gambar.</div>
         </div>
     @endif

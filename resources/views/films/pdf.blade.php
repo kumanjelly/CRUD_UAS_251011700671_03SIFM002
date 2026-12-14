@@ -35,8 +35,8 @@
                 <td class="center">{{ $i + 1 }}</td>
                 <td class="center">{{ $film->id_film }}</td>
                 <td class="center">
-                    @if ($film->gambar && file_exists(public_path('storage/' . $film->gambar)))
-                        <img src="{{ public_path('storage/' . $film->gambar) }}" width="45">
+                    @if ($film->gambar && file_exists(public_path('uploads/' . $film->gambar)))
+                        <img src="{{ public_path('uploads/' . $film->gambar) }}" width="45">
                     @else
                         -
                     @endif

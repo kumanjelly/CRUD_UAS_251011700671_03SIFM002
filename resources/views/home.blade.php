@@ -15,7 +15,7 @@
                 <div class="carousel-item {{ $i === 0 ? 'active' : '' }}">
                     <div class="slide">
                         @if ($f->gambar)
-                            <div class="slide-bg" style="background-image:url('{{ asset('storage/' . $f->gambar) }}')"></div>
+                            <div class="slide-bg" style="background-image:url('{{ asset('uploads/' . $f->gambar) }}')"></div>
                         @endif
                         <div class="container">
                             <div class="row align-items-center g-4">
@@ -39,7 +39,7 @@
                                 </div>
                                 <div class="col-md-5 order-1 order-md-2 text-center">
                                     @if ($f->gambar)
-                                        <img src="{{ asset('storage/' . $f->gambar) }}" class="slide-poster img-fluid" alt="{{ $f->judul }}">
+                                        <img src="{{ asset('uploads/' . $f->gambar) }}" class="slide-poster img-fluid" alt="{{ $f->judul }}">
                                     @endif
                                 </div>
                             </div>

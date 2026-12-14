@@ -33,7 +33,7 @@
                         <td>{{ $film->id_film }}</td>
                         <td>
                             @if ($film->gambar)
-                                <img src="{{ asset('storage/' . $film->gambar) }}" width="60" class="rounded" alt="{{ $film->judul }}">
+                                <img src="{{ asset('uploads/' . $film->gambar) }}" width="60" class="rounded" alt="{{ $film->judul }}">
                             @else
                                 -
                             @endif

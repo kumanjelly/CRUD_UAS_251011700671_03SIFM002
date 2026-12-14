@@ -7,7 +7,7 @@
         <div class="row g-4">
             <div class="col-md-3">
                 @if ($film->gambar)
-                    <img src="{{ asset('storage/' . $film->gambar) }}" class="img-fluid rounded" alt="{{ $film->judul }}">
+                    <img src="{{ asset('uploads/' . $film->gambar) }}" class="img-fluid rounded" alt="{{ $film->judul }}">
                 @endif
             </div>
             <div class="col-md-9">

@@ -5,7 +5,7 @@
     <div class="card film-card h-100 border-0 shadow-sm">
         <div class="position-relative">
             @if ($film->gambar)
-                <img src="{{ asset('storage/' . $film->gambar) }}" class="card-img-top poster" alt="{{ $film->judul }}">
+                <img src="{{ asset('uploads/' . $film->gambar) }}" class="card-img-top poster" alt="{{ $film->judul }}">
             @else
                 <div class="poster bg-secondary d-flex align-items-center justify-content-center text-white">Tanpa Poster</div>
             @endif
